@@ -1,0 +1,1 @@
+echo "Toto je můj první soubor."
